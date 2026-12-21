@@ -1,6 +1,0 @@
-if SHIELD_SOUTHPAW75
-
-config ZMK_KEYBOARD_NAME
-default "southpaw75"
-
-endif

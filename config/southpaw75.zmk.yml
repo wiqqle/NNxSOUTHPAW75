@@ -1,9 +1,0 @@
-file_format: "1"
-id: southpaw75
-name: southpaw75
-type: shield
-url: https://github.com/kelvinhall05/Southpaw75
-requires: [pro_micro]
-features:
-  - keys
-  - studio
